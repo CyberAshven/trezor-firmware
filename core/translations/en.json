@@ -199,7 +199,12 @@
     "bitcoin__key_compare_with_cosigner": "Compare with the cosigner.",
     "bitcoin__key_matches_this_trezor": "Matches this Trezor.",
     "bitcoin__key_origin": "Key origin",
-    "bitcoin__locktime_no_effect": "Locktime is set but will have no effect.",
+    "bitcoin__locktime_no_effect": {
+      "Bolt": "Locktime is set but will have no effect.",
+      "Caesar": "Locktime is set but will have no effect",
+      "Delizia": "Locktime is set but will have no effect.",
+      "Eckhart": "Locktime is set but will have no effect."
+    },
     "bitcoin__locktime_set_to": "Locktime set to",
     "bitcoin__locktime_set_to_blockheight": "Locktime set to blockheight",
     "bitcoin__lot_of_change_outputs": {
