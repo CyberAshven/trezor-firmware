@@ -44,8 +44,8 @@
     "address__public_key_confirmed": {
       "Bolt": "",
       "Caesar": "",
-      "Delizia": "Public key confirmed",
-      "Eckhart": "Public key confirmed"
+      "Delizia": "Public key confirmed.",
+      "Eckhart": "Public key confirmed."
     },
     "address__qr_code": "QR code",
     "address__title_cosigner": "(cosigner)",
