@@ -1601,12 +1601,7 @@
       "Delizia": "",
       "Eckhart": ""
     },
-    "reset__by_continuing": {
-      "Bolt": "By continuing you agree to Trezor Company's terms and conditions.",
-      "Caesar": "By continuing you agree to Trezor Company's terms and conditions.",
-      "Delizia": "By continuing you agree to Trezor Company's terms and conditions.",
-      "Eckhart": "By continuing, you agree to Trezor Company's Terms of Use."
-    },
+    "reset__by_continuing": "By continuing, you agree to Trezor Company's Terms of Use.",
     "reset__cancel_create_wallet": {
       "Bolt": "",
       "Caesar": "",
