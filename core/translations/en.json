@@ -228,7 +228,12 @@
     "bitcoin__title_update_transaction": "Update transaction",
     "bitcoin__unknown_path": "Unknown path",
     "bitcoin__unusually_high_fee": "Unusually high fee.",
-    "bitcoin__unverified_external_inputs": "The transaction contains unverified external inputs.",
+    "bitcoin__unverified_external_inputs": {
+      "Bolt": "The transaction contains unverified external inputs.",
+      "Caesar": "The transaction contains unverified external inputs",
+      "Delizia": "The transaction contains unverified external inputs.",
+      "Eckhart": "The transaction contains unverified external inputs."
+    },
     "bitcoin__valid_signature": "The signature is valid.",
     "bitcoin__view_descriptor": "View descriptor",
     "bitcoin__voting_rights": "Voting rights to",
