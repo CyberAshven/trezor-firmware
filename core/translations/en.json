@@ -420,12 +420,7 @@
       "Eckhart": ""
     },
     "buttons__continue": "Continue",
-    "buttons__continue_anyway": {
-      "Bolt": "Continue anyway",
-      "Caesar": "Continue anyway",
-      "Delizia": "Continue anyway",
-      "Eckhart": "Continue anyway"
-    },
+    "buttons__continue_anyway": "Continue anyway",
     "buttons__details": "Details",
     "buttons__disconnect": {
       "Bolt": "",
