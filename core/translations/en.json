@@ -2227,7 +2227,12 @@
       "Delizia": "Using different paths for different XPUBs.",
       "Eckhart": "Using different paths for different XPUBs."
     },
-    "send__receiving_to_multisig": "Receiving to a multisig address.",
+    "send__receiving_to_multisig": {
+      "Bolt": "Receiving to a multisig address.",
+      "Caesar": "Receiving to a multisig address",
+      "Delizia": "Receiving to a multisig address.",
+      "Eckhart": "Receiving to a multisig address."
+    },
     "send__send_from": "Send from",
     "send__send_in_the_app": {
       "Bolt": "",
