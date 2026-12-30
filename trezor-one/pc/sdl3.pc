@@ -1,0 +1,6 @@
+root=${pcfiledir}/../sdl/root
+Name: sdl3
+Description: SDL3 (unpacked Debian package)
+Version: 3.2.10
+Cflags: -I${root}/usr/include
+Libs: -L${root}/usr/lib/x86_64-linux-gnu -lSDL3 -Wl,-rpath-link,${root}/usr/lib/x86_64-linux-gnu

@@ -1,0 +1,1 @@
+{"name":"suite-harness","private":true,"type":"module","dependencies":{"@noble/curves":"^2.5.1","@noble/hashes":"^2.5.1","@scure/base":"2.5.1","@sinclair/typebox":"0.34.52","cashaddrjs":"0.4.4","varuint-bitcoin":"2.0.1","wif":"5.0.0"}}
